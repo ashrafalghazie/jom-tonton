@@ -9,6 +9,7 @@ const svg=(b)=>`<svg viewBox="0 0 48 48" aria-hidden="true">${b}</svg>`;
 const heart='M24 41C9 30 5 23 5 16a10 10 0 0 1 19-4 10 10 0 0 1 19 4c0 7-4 14-19 25z';
 const CATS={
  baru:{n:'Video baru',c:'#fff09a',i:`<path d="M24 3l6 13 14 2-10 10 2 15-12-7-12 7 2-15L4 18l14-2z" fill="#f08c00" stroke="#f08c00" stroke-width="3" stroke-linejoin="round"/><path d="M24 15v13M24 34v.500" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,q:'Apa perkara baik yang kamu nampak dalam video tadi?'},
+ geng:{n:'YouTuber kegemaran',c:'#ffd2c2',i:`<circle cx="24" cy="16" r="10" fill="#c23b22"/><path d="M6 44c0-11 8-16 18-16s18 5 18 16z" fill="#c23b22"/><path d="M21 11l8 5-8 5z" fill="#fff"/>`,q:'Apa yang seronok dalam video tadi? Cerita pada ibu atau ayah.'},
  kasih:{n:'Kasih sayang',c:'#ffc9c4',i:`<path d="${heart}" fill="#ef4f5f"/><path d="M13 15q2-4 6-3" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>`,q:'Siapa yang kamu sayang? Pergi peluk dia sekarang!'},
  syukur:{n:'Iman & syukur',c:'#d3cdf6',i:`<path d="M31 6a18 18 0 1 0 11 27A15 15 0 0 1 31 6z" fill="#6a56c9"/><path d="M36 13l2 5 5 .4-4 3.4 1.300 5-4.300-2.700-4.300 2.700 1.300-5-4-3.400 5-.4z" fill="#ffb52e"/>`,q:'Cuba sebut tiga perkara yang kamu syukuri hari ini.'},
  tanggung:{n:'Tanggung&shy;jawab',c:'#bfe6d2',i:`<rect x="9" y="8" width="30" height="35" rx="5" fill="#1f8a63"/><rect x="17" y="4" width="14" height="8" rx="3" fill="#17383a"/><path d="M15 21l3 3 5-6M15 33l3 3 5-6M28 22h6M28 34h6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,q:'Apa satu tugas di rumah yang kamu boleh buat hari ini?'},
@@ -26,9 +27,12 @@ const AGES=[['','Semua umur'],['4','4–6'],['7','7–9'],['10','10–12']],LANG
 let cat='',favOnly=false,cur=null,player=null,tick=0,gen=0;
 const baruList=()=>S.auto&&typeof BARU!=='undefined'?BARU:[];
 // Susunan dikocok sekali setiap kali app dibuka, jadi tak sama setiap kali.
+// Video automatik pula ikut yang paling baru dulu, bergilir antara channel.
 const RANK={},rank=v=>RANK[v.id]??(RANK[v.id]=Math.random());
+if(typeof BARU!=='undefined'){const n={};for(const v of BARU){n[v.by]=(n[v.by]??-1)+1;RANK[v.id]=n[v.by]+Math.random()*.9}}
+const AUTO=['baru','geng'];
 let picks=null;
-function pilih(){const l=all().filter(v=>v.c!=='baru'&&fits(v));const f=l.filter(v=>!S.seen.includes(v.id)),o=l.filter(v=>S.seen.includes(v.id));return [...f.sort((a,b)=>rank(a)-rank(b)),...o.sort((a,b)=>rank(a)-rank(b))].slice(0,8).map(v=>v.id)}
+function pilih(){const l=all().filter(v=>!AUTO.includes(v.c)&&fits(v));const f=l.filter(v=>!S.seen.includes(v.id)),o=l.filter(v=>S.seen.includes(v.id));return [...f.sort((a,b)=>rank(a)-rank(b)),...o.sort((a,b)=>rank(a)-rank(b))].slice(0,8).map(v=>v.id)}
 const fits=v=>(!S.lang||v.l===S.lang)&&(!S.age||(v.a[0]<=+S.age+2&&v.a[1]>=+S.age));
 const all=()=>[...S.own,...VIDEOS,...baruList()].filter(v=>CATS[v.c]&&!S.hide.includes(v.id));
 const shown=()=>all().filter(v=>(!cat||v.c===cat)&&fits(v)&&(!favOnly||S.fav.includes(v.id))).sort((a,b)=>rank(a)-rank(b));
@@ -107,7 +111,7 @@ function settings(msg=''){
   <h3>Had masa menonton sehari</h3><p>Hari ini dah tonton ${Math.floor(S.used/60)} minit.</p>
   <select class="fld" id="lim" aria-label="Had masa">${[[0,'Tiada had'],[15,'15 minit'],[30,'30 minit'],[45,'45 minit'],[60,'1 jam'],[90,'1 jam 30 minit'],[120,'2 jam']].map(([m,n])=>`<option value="${m}" ${S.limit===m?'selected':''}>${n}</option>`).join('')}</select>
   <button class="btn q" id="rst">Kira semula masa hari ini</button>
-  <h3>Video baru automatik</h3><p>Video terbaru dari Omar & Hana, Didi & Friends, Upin & Ipin, SciShow Kids dan Sesame Street. Video ini belum disemak oleh sesiapa.</p>
+  <h3>Video baru automatik</h3><p>Video terbaru dari Omar & Hana, Didi & Friends, Upin & Ipin, SciShow Kids, Sesame Street, dan semua YouTuber kegemaran (Aqil Zulkiflee, Dinda & Kasih, Faiq Freestyle). Video ini belum disemak oleh sesiapa.</p>
   <select class="fld" id="aut" aria-label="Video baru automatik"><option value="1">Hidup</option><option value="0" ${S.auto?'':'selected'}>Tutup</option></select>
   <h3>Tambah video sendiri</h3><p>Salin link video dari YouTube. Tonton dulu sampai habis sebelum tambah.</p>
   <form id="add"><input class="fld" name="u" placeholder="Link YouTube" aria-label="Link YouTube" required><input class="fld" name="t" placeholder="Tajuk video" aria-label="Tajuk video" required maxlength="80"><select class="fld" name="c" aria-label="Topik">${Object.entries(CATS).filter(([k])=>k!=='baru').map(([k,c])=>`<option value="${k}">${c.n}</option>`).join('')}</select><select class="fld" name="l" aria-label="Bahasa"><option value="ms">Melayu</option><option value="en">English</option></select><div class="err" role="alert">${esc(msg)}</div><button class="btn">Tambah</button></form>

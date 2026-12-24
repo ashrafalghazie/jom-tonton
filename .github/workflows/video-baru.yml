@@ -1,7 +1,7 @@
 name: Video baru
 on:
   schedule:
-    - cron: '17 20 * * *' # 4:17 pagi waktu Malaysia
+    - cron: '17 8,20 * * *' # 4:17 pagi dan 4:17 petang waktu Malaysia
   workflow_dispatch:
 permissions:
   contents: write

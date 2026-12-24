@@ -8,16 +8,26 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FAIL = ROOT / 'baru.js'
-SIMPAN = 10  # video paling baru yang disimpan bagi setiap channel
-# id channel, nama dalam app, bahasa, umur dari, umur hingga
+# Topik 'baru' = channel budak, 'geng' = YouTuber kegemaran.
+SIMPAN = {'baru': 10, 'geng': 20}  # video paling baru yang disimpan bagi setiap channel
+# id channel, nama dalam app, bahasa, umur dari, umur hingga, topik
 CHANNEL = [
-    ('UCiZL26ScfRZDdEAkkPJgJbA', 'Omar & Hana', 'ms', 4, 9),
-    ('UCr9QW8w8CvVAe3MSWZCAn-Q', 'Didi & Friends', 'ms', 4, 8),
-    ('UCR1c65UsjpaVgcLKa7eM1tg', "Les' Copaque Production", 'ms', 4, 12),
-    ('UCRFIPG2u1DxKLNuE3y2SjHA', 'SciShow Kids', 'en', 5, 11),
-    ('UCoookXUzPciGrEZEXmh4Jjg', 'Sesame Street', 'en', 4, 7),
+    ('UCiZL26ScfRZDdEAkkPJgJbA', 'Omar & Hana', 'ms', 4, 9, 'baru'),
+    ('UCr9QW8w8CvVAe3MSWZCAn-Q', 'Didi & Friends', 'ms', 4, 8, 'baru'),
+    ('UCR1c65UsjpaVgcLKa7eM1tg', "Les' Copaque Production", 'ms', 4, 12, 'baru'),
+    ('UCRFIPG2u1DxKLNuE3y2SjHA', 'SciShow Kids', 'en', 5, 11, 'baru'),
+    ('UCoookXUzPciGrEZEXmh4Jjg', 'Sesame Street', 'en', 4, 7, 'baru'),
+    ('UCPypMJ6WvDh0gEzZvSuaepQ', 'Aqil Zulkiflee', 'ms', 4, 12, 'geng'),
+    ('UCgFsd6QZJzE15hQaXU0MNdg', 'Aqil Zulkiflee Gaming', 'ms', 4, 12, 'geng'),
+    ('UCF2rBO-foAkR4joGoJqg8kw', 'mizzatie', 'ms', 4, 12, 'geng'),  # Dinda & Kasih
+    ('UCveDces0mASX0yeViTDAZTg', 'Faiq Freestyle', 'ms', 4, 12, 'geng'),
 ]
-BUANG = re.compile(r'#?shorts?\b|\blive\b|24/7|teaser|trailer|treler|promo|iklan|pepsodent|indonesia|\bjam\b|\bhours?\b|marathon|akan datang|coming soon|fun run|trivia|christmas|xmas|santa|halloween|festive|holiday', re.I)
+BUANG = re.compile(r'#?shorts?\b|\blive\b|24/7|teaser|trailer|treler|promo|iklan|pepsodent|indonesia|marathon|akan datang|coming soon|fun run|trivia|christmas|xmas|santa|halloween|festive|holiday', re.I)
+
+# Kompilasi berjam-jam. Tak dipakai untuk YouTuber sebab banyak tajuk mereka bermula dengan "24 JAM".
+BUANG_PANJANG = re.compile(r'\bjam\b|\bhours?\b', re.I)
+# Tapisan tambahan ikut tajuk untuk YouTuber: hantu, seram dan game dewasa.
+BUANG_GENG = re.compile(r'hantu|seram|pocong|sihir|horror|scary|haunted|demon|zombie|bloodmoon|anomaly|keep the door|99 night|kkn|bunuh|\bgta\b|attack on titan|pregnant|isteri', re.I)
 
 
 def ambil(url):
@@ -75,26 +85,31 @@ def kemas(tajuk, nama):
 
 
 def cari(c, lama, pilihan):
-    cid, nama, l, dari, hingga = c
-    kenal = {v['id'] for v in lama}
+    cid, nama, l, dari, hingga, topik = c
+    had = SIMPAN[topik]
+    kenal = {v['id']: v for v in lama if v['by'] == nama}
     ada = [v for v in lama if v['by'] == nama and v['id'] not in pilihan]
     try:
         senarai = dari_rss(cid) or []
-        if len(senarai) < SIMPAN:  # RSS kadang gagal, atau penuh dengan Shorts
+        if len(senarai) < had * 2:  # RSS kadang gagal, atau penuh dengan Shorts
             senarai = list(dict(senarai + dari_halaman(cid)).items())
     except Exception as e:
         print('ralat', nama, e)
         senarai = []
-    baru = []
+    siap, baru = [], 0
     for vid, tajuk in senarai:
-        if len(baru) >= SIMPAN:
+        if len(siap) >= had:
             break
-        if not re.fullmatch(r'[\w-]{11}', vid) or vid in pilihan or vid in kenal or BUANG.search(tajuk):
+        if not re.fullmatch(r'[\w-]{11}', vid) or vid in pilihan or BUANG.search(tajuk) or (BUANG_GENG if topik == 'geng' else BUANG_PANJANG).search(tajuk):
             continue
-        if sah(vid, nama):
-            baru.append({'id': vid, 't': kemas(tajuk, nama), 'c': 'baru', 'l': l, 'a': [dari, hingga], 'by': nama})
-    print(nama, 'dibaca:', len(senarai), 'baru:', len(baru))
-    return (baru + ada)[:SIMPAN], bool(senarai)
+        if vid in kenal:
+            siap.append(kenal[vid])
+        elif sah(vid, nama):
+            siap.append({'id': vid, 't': kemas(tajuk, nama), 'c': topik, 'l': l, 'a': [dari, hingga], 'by': nama})
+            baru += 1
+    print(nama, 'dibaca:', len(senarai), 'disimpan:', len(siap), 'baru:', baru)
+    ada_id = {v['id'] for v in siap}
+    return (siap + [v for v in ada if v['id'] not in ada_id])[:had], bool(senarai)
 
 
 def main():
