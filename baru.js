@@ -1,7 +1,7 @@
 const BARU=[
 {
-"id": "VMWu7C5xnG0",
-"t": "Cuci Tangan Dulu",
+"id": "skCmzbUxF0w",
+"t": "Mimi Hilang Misi Mencari Bermula!!",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -11,8 +11,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "sIri-5YnOH0",
-"t": "Kisah Sufi",
+"id": "2lusqASgHmk",
+"t": "Koleksi Lagu Popular Omar & Hana",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -22,8 +22,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "b2hpBVAoQvU",
-"t": "75 Minit",
+"id": "8PdH2sdl4o4",
+"t": "Pendekar Omar",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -33,8 +33,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "ORo5JJ4NvLk",
-"t": "Sabar Papa",
+"id": "TYajgW9qqns",
+"t": "TV Atuk",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -44,8 +44,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "WSQ20X631MA",
-"t": "Jom Belajar Mengaji",
+"id": "MGmBFX8QWlY",
+"t": "Jom Sambut Ramadan",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -55,8 +55,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "kna9eRZhdnc",
-"t": "Mama Me Time",
+"id": "lh3gftf6qIk",
+"t": "Kompilasi 90 Minit Omar & Hana",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -66,8 +66,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "evIWw0fvWJc",
-"t": "Omar & Hana - Haiwan Laut",
+"id": "iPG5Y8RpHtE",
+"t": "Jom Tengok Atuk",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -77,8 +77,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "ITo3qFK8huI",
-"t": "Omar & Hana - Seronoknya Main Basikal",
+"id": "9ZsacM6ZHFg",
+"t": "Masa Dengan Keluarga",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -88,8 +88,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "mGid3Jl6VJA",
-"t": "Kompilasi Season 1",
+"id": "hK-gFqexVtY",
+"t": "Diari Omar & Hana",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -99,8 +99,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "Xd3jB2KYtrU",
-"t": "Omar & Hana - Malaikat Hebat",
+"id": "_TL7gsbSieM",
+"t": "Jom Beribadah!",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -110,8 +110,8 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "iG_t4Et9ekI",
-"t": "Arena Bola Toksik",
+"id": "q2I7LjktthQ",
+"t": "Samar - Samar",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -121,8 +121,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "eh_IfZQgjnc",
-"t": "Singa Dan Musang",
+"id": "oI9LnJy3FL0",
+"t": "Saya Oga",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -132,8 +132,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "mLsNdBdVj_0",
-"t": "Dua Lawan Dua",
+"id": "_Rz-cq1CsaQ",
+"t": "Libas",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -143,8 +143,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "Xs5fNCp1UcE",
-"t": "Singa Dan Tikus",
+"id": "f4zP4EAhiKg",
+"t": "Jack & Kacang Ajaib Bahagian 2",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -154,8 +154,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "UrmQUi084ww",
-"t": "Kita Lawan",
+"id": "HeB3LORLqJk",
+"t": "Cabaran Olimpik",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -165,8 +165,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "a_NQEeXyQRY",
-"t": "Si Tudung Merah",
+"id": "o7GMaK0cibI",
+"t": "Jack Dan Kacang Ajaib Bahagian 1",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -176,8 +176,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "Jv6-lpgRTUg",
-"t": "Tiga Anak Ayam Dan Serigala",
+"id": "j0OJ74p00L4",
+"t": "Larian Harapan",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -187,8 +187,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "c2ATWW4GfV0",
-"t": "Penggembala Dan Serigala",
+"id": "AYkj2bURhzI",
+"t": "Anak Itik Yang Istimewa",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -198,8 +198,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "GcLiZaIgPXg",
-"t": "Misi Terakhir Didi?",
+"id": "9q7WmVZX8CE",
+"t": "Gol Penentu",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -209,8 +209,8 @@ const BARU=[
 "by": "Didi & Friends"
 },
 {
-"id": "Gb3GKJbtSJU",
-"t": "Apa! Wana Dalam BAHAYA?",
+"id": "gzYVBSr-F6k",
+"t": "Kancil Dan Buaya",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -218,6 +218,72 @@ const BARU=[
 8
 ],
 "by": "Didi & Friends"
+},
+{
+"id": "aSF-7YqQ_uE",
+"t": "Upin & Ipin Musim 20 - Bintik Merah (Episod Baru)",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Les' Copaque Production"
+},
+{
+"id": "RxSpGcPpV6Q",
+"t": "Tagline Upin & Ipin - In Sign Language",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Les' Copaque Production"
+},
+{
+"id": "5h3h64t9zCc",
+"t": "Ulang Tahun Upin & Ipin yang Ke-20",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Les' Copaque Production"
+},
+{
+"id": "j4ezoSF2Z5o",
+"t": "Selamat Hari Jadi Upin & Ipin",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Les' Copaque Production"
+},
+{
+"id": "e2iHycbqfZI",
+"t": "Upin & Ipin Di Hari Kebangsaan - Lepak Les' Copaque Podcast",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Les' Copaque Production"
+},
+{
+"id": "N-SHxZo24Cc",
+"t": "Upin & Ipin dan Baskin Robbins",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Les' Copaque Production"
 },
 {
 "id": "GAO8a3ip-QU",
@@ -264,180 +330,158 @@ const BARU=[
 "by": "Les' Copaque Production"
 },
 {
-"id": "kuK33yZjH0o",
-"t": "Mini Karnival Upin & Ipin 2026 - IOI Mall Damansara",
+"id": "4VinwOQkHGg",
+"t": "The Yuckiest Animals",
 "c": "baru",
-"l": "ms",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "WX_E1CAZjaQ",
+"t": "KABOOM! All About Volcanoes!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "0jKoOUZ1GBM",
+"t": "Every Kind of Volcano",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "8qdYCpSW2eY",
+"t": "The Biggest Volcano Ever is in Space!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "YR4wtGWK7eE",
+"t": "Hawai’i: Land of Volcanoes",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "RvRU_4XWPlw",
+"t": "Solving Problems Around the Fort!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "v8cDsAf0nN0",
+"t": "Squeaks' Adventure Around The World!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "kKqd0_cydZM",
+"t": "Iceland: A Land of Ice AND Fire!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "HhXnRfyUbeQ",
+"t": "The Fiordlands of New Zealand!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "0U4lOGo593k",
+"t": "Yellowstone: The World’s First National Park!",
+"c": "baru",
+"l": "en",
+"a": [
+5,
+11
+],
+"by": "SciShow Kids"
+},
+{
+"id": "hpIshOFL8DU",
+"t": "Sesame Street Full Episodes!Learn ABCs, 123s, Nursery Rhymes, & MORE",
+"c": "baru",
+"l": "en",
 "a": [
 4,
-12
+7
 ],
-"by": "Les' Copaque Production"
+"by": "Sesame Street"
 },
 {
-"id": "tborTvKfQzU",
-"t": "Upin & Ipin - Minyak Sawit Malaysia Luar Biasa",
+"id": "hbn_W5AL1Dw",
+"t": "Winter Car Race with Elmo, Abby, & Cookie Monster",
 "c": "baru",
-"l": "ms",
+"l": "en",
 "a": [
 4,
-12
+7
 ],
-"by": "Les' Copaque Production"
+"by": "Sesame Street"
 },
 {
-"id": "p-2Eu5uH7-k",
-"t": "Selamat Ulang Tahun Ke - 35 MNCTV",
+"id": "HxFwI7oIj4w",
+"t": "Elmo Songs with Friends! Ms. Rachel, Peppa Pig, Bounce Patrol & MORE",
 "c": "baru",
-"l": "ms",
+"l": "en",
 "a": [
 4,
-12
+7
 ],
-"by": "Les' Copaque Production"
+"by": "Sesame Street"
 },
 {
-"id": "wuIUAgsi00U",
-"t": "Upin & Ipin - Gembira Bermain (Dangdut Version)",
+"id": "6mb38thJZtY",
+"t": "Grover's Super Suitycase",
 "c": "baru",
-"l": "ms",
+"l": "en",
 "a": [
 4,
-12
+7
 ],
-"by": "Les' Copaque Production"
-},
-{
-"id": "hMVwd5atRZk",
-"t": "Dalam Kenangan Tun Dr Siti Hasmah",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Les' Copaque Production"
-},
-{
-"id": "teZDOBfZ8Hg",
-"t": "Upin & Ipin Musim 20 - Ketam Nipah (Episod Baru)",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Les' Copaque Production"
-},
-{
-"id": "annJ7XUxMjk",
-"t": "Going to the Doctor!",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "XtSq1wcFSEI",
-"t": "Your Body's Senses",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "vKxpbmdPSyk",
-"t": "Senses You Didn’t Know You Have",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "6WNHyAXIN8c",
-"t": "How Ears Let Us Hear the World!",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "r2xP7heE0wk",
-"t": "How Eyes Let Us See The World",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "VXINWLn57sE",
-"t": "Mountains And Volcanoes!",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "1bRTC3cfJIk",
-"t": "Water Has Superpowers",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "vD-ZwMjRDPU",
-"t": "Water's Amazing Journey",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "f-FsMRCutlI",
-"t": "Water Made the Grand Canyon!",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
-},
-{
-"id": "5Ssty1ejoek",
-"t": "Where Can We Find Water?",
-"c": "baru",
-"l": "en",
-"a": [
-5,
-11
-],
-"by": "SciShow Kids"
+"by": "Sesame Street"
 },
 {
 "id": "QLC32zDmgTI",
@@ -497,50 +541,6 @@ const BARU=[
 {
 "id": "2z3r2FucYEQ",
 "t": "Build a Butterfly House with Elmo, Abby, and Grover!",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "8H_rHojWFkk",
-"t": "Elmo & Friends Visit the Farm!",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "52U_rJfsqpk",
-"t": "What’s That Sound with Elmo & Peppa Pig!",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "XcoQERDzTcM",
-"t": "Elmo Runs the Race and MORE",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "fVhIESqeI3s",
-"t": "Show Kindness with Elmo and Friends!",
 "c": "baru",
 "l": "en",
 "a": [
