@@ -26,8 +26,8 @@ BUANG = re.compile(r'#?shorts?\b|\blive\b|24/7|teaser|trailer|treler|promo|iklan
 
 # Kompilasi berjam-jam. Tak dipakai untuk YouTuber sebab banyak tajuk mereka bermula dengan "24 JAM".
 BUANG_PANJANG = re.compile(r'\bjam\b|\bhours?\b', re.I)
-# Tapisan tambahan ikut tajuk untuk YouTuber: hantu, seram dan game dewasa.
-BUANG_GENG = re.compile(r'hantu|seram|pocong|sihir|horror|scary|haunted|demon|zombie|bloodmoon|anomaly|keep the door|99 night|kkn|bunuh|\bgta\b|attack on titan|pregnant|isteri', re.I)
+# Tapisan tambahan ikut tajuk untuk YouTuber: game dan tajuk dewasa. Video hantu dibenarkan.
+BUANG_GENG = re.compile(r'bunuh|\bgta\b|attack on titan|pregnant|isteri', re.I)
 
 
 def ambil(url):

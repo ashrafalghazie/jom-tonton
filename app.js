@@ -23,6 +23,18 @@ const CATS={
  kartun:{n:'Kartun Malaysia',c:'#ffcfa8',i:`<path d="M15 4l9 9 9-9" stroke="#17383a" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="4" y="13" width="40" height="29" rx="7" fill="#e2542b"/><rect x="10" y="19" width="28" height="17" rx="4" fill="#fff"/><path d="M21 22l9 5.500-9 5.500z" fill="#17383a"/>`,q:'Apa perangai baik watak dalam cerita tadi?'},
  mukbang:{n:'Mukbang',c:'#c9ecf0',i:`<path d="M5 23h38c0 11-7 19-19 19S5 34 5 23z" fill="#127c8a"/><path d="M12 19c0-7 6-9 12-9s12 2 12 9z" fill="#fff"/><path d="M31 15L43 4M35 18L46 9" stroke="#8a4b20" stroke-width="3.500" stroke-linecap="round"/>`,q:'Makan secukupnya ya. Apa makanan sihat yang kamu suka?'}
 };
+// Butang di skrin utama. Setiap satu menggabungkan topik dalam CATS.
+const GROUPS={
+ baru:{of:['baru']},
+ geng:{of:['geng']},
+ nilai:{n:'Nilai murni',as:'kasih',of:['kasih','tanggung','baik','emosi']},
+ syukur:{of:['syukur']},
+ ilmu:{n:'Ilmu & sains',as:'alam',of:['alam','badan','hidup']},
+ lagu:{n:'Lagu',of:['lagu','cikgu']},
+ kartun:{of:['kartun']},
+ mukbang:{of:['mukbang']}
+};
+for(const k in GROUPS)GROUPS[k]={...CATS[GROUPS[k].as||k],...GROUPS[k]};
 const AGES=[['','Semua umur'],['4','4–6'],['7','7–9'],['10','10–12']],LANGS=[['','Semua'],['ms','Melayu'],['en','English']];
 let cat='',favOnly=false,cur=null,player=null,tick=0,gen=0;
 const baruList=()=>S.auto&&typeof BARU!=='undefined'?BARU:[];
@@ -35,19 +47,20 @@ let picks=null;
 function pilih(){const l=all().filter(v=>!AUTO.includes(v.c)&&fits(v));const f=l.filter(v=>!S.seen.includes(v.id)),o=l.filter(v=>S.seen.includes(v.id));return [...f.sort((a,b)=>rank(a)-rank(b)),...o.sort((a,b)=>rank(a)-rank(b))].slice(0,8).map(v=>v.id)}
 const fits=v=>(!S.lang||v.l===S.lang)&&(!S.age||(v.a[0]<=+S.age+2&&v.a[1]>=+S.age));
 const all=()=>[...S.own,...VIDEOS,...baruList()].filter(v=>CATS[v.c]&&!S.hide.includes(v.id));
-const shown=()=>all().filter(v=>(!cat||v.c===cat)&&fits(v)&&(!favOnly||S.fav.includes(v.id))).sort((a,b)=>rank(a)-rank(b));
+const shown=()=>all().filter(v=>(!cat||GROUPS[cat].of.includes(v.c))&&fits(v)&&(!favOnly||S.fav.includes(v.id))).sort((a,b)=>rank(a)-rank(b));
 const thumb=v=>`<div class="th" style="--c:${CATS[v.c].c}">${svg(CATS[v.c].i)}<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" onerror="this.remove()"></div>`;
 const card=v=>`<div class="v"><button class="go" data-v="${v.id}">${thumb(v)}<b>${esc(v.t)}</b><small>${esc(v.by)}</small></button><button class="fav" data-f="${v.id}" aria-label="Kegemaran" aria-pressed="${S.fav.includes(v.id)}"><svg viewBox="0 0 48 48"><path d="${heart}"/></svg></button></div>`;
 const seg=(l,k)=>l.map(([v,n])=>`<button data-k="${k}" data-x="${v}" aria-pressed="${S[k]===v}">${n}</button>`).join('');
 function draw(){
   $('#ages').innerHTML=seg(AGES,'age');$('#langs').innerHTML=seg(LANGS,'lang');
-  $('#cats').innerHTML=Object.entries(CATS).map(([k,c])=>`<button class="cat" style="--c:${c.c}" data-c="${k}" aria-pressed="${cat===k}">${svg(c.i)}${c.n}</button>`).join('');
+  $('#cats').innerHTML=Object.entries(GROUPS).map(([k,c])=>`<button class="cat" style="--c:${c.c}" data-c="${k}" aria-pressed="${cat===k}">${svg(c.i)}${c.n}</button>`).join('');
   $('#favb').setAttribute('aria-pressed',favOnly);
   const l=shown();let h='';
   if(!l.length)h=`<div class="empty">${favOnly?'Belum ada kegemaran di sini. Tekan hati pada video yang kamu suka.':'Tiada video untuk pilihan ini. Cuba umur, bahasa atau topik lain.'}</div>`;
   else{
     if(!cat&&!favOnly){picks=picks||pilih();const p=picks.map(i=>l.find(v=>v.id===i)).filter(Boolean);if(p.length)h+=`<h2>Pilihan kali ini</h2><div class="grid">${p.map(card).join('')}</div>`}
-    for(const k in CATS){const g=l.filter(v=>v.c===k);if(g.length)h+=`<h2>${CATS[k].n}</h2><div class="grid">${g.map(card).join('')}</div>`}
+    const part=cat?GROUPS[cat].of.map(k=>[CATS[k].n,[k]]):Object.values(GROUPS).map(g=>[g.n,g.of]);
+    for(const [n,of] of part){const g=l.filter(v=>of.includes(v.c));if(g.length)h+=`<h2>${n}</h2><div class="grid">${g.map(card).join('')}</div>`}
   }
   $('#out').innerHTML=h;
 }

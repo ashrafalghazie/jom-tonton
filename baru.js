@@ -451,6 +451,17 @@ const BARU=[
 "by": "Sesame Street"
 },
 {
+"id": "hpIshOFL8DU",
+"t": "Sesame Street Full Episodes!Learn ABCs, 123s, Nursery Rhymes, & MORE",
+"c": "baru",
+"l": "en",
+"a": [
+4,
+7
+],
+"by": "Sesame Street"
+},
+{
 "id": "fVhIESqeI3s",
 "t": "Show Kindness with Elmo and Friends!",
 "c": "baru",
@@ -530,17 +541,6 @@ const BARU=[
 {
 "id": "uUudukv3bEI",
 "t": "The Thankful Song with Elmo and Chris Pratt",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "HqAG_kACajc",
-"t": "Elmo and Tango's Puppy Playdate",
 "c": "baru",
 "l": "en",
 "a": [
@@ -770,8 +770,30 @@ const BARU=[
 "by": "Aqil Zulkiflee"
 },
 {
-"id": "rvoUi-vyYw4",
-"t": "Mobile Legend X Aqil Zulkiflee Collab",
+"id": "Cf1iJUrV-o8",
+"t": "SERAM AIRPORT SECURITY ANOMALY",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "xE7Gw9mRHMo",
+"t": "KEEP THE DOOR LOCKED BLOODMOON WEH SERAM GILA",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "9-Ms1wy3Z_o",
+"t": "SERAM NENEK SIHIR ESCAPE CANDY WITCH SCARY OBBY",
 "c": "geng",
 "l": "ms",
 "a": [
@@ -783,6 +805,28 @@ const BARU=[
 {
 "id": "TzuYkTUa1YM",
 "t": "AKU MASUK DUNIA ASMR SQUISHY STEAL ASMR",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "VbO9n7Pu7Vc",
+"t": "24 JAM LARI HANTU SUSHI ESCAPE THE SUSHI RESTAURANT SCARY OBBY",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "fF4OGXDoskE",
+"t": "24 JAM JUAL KENTANG SELL FRIES ANOMALY",
 "c": "geng",
 "l": "ms",
 "a": [
@@ -814,6 +858,50 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "4K_1tC7iq80",
+"t": "AKU JADI DOKTOR ANIMAL HOSPITAL ANOMALY",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "TJk7NJflY0o",
+"t": "KUNCI PINTU WEH ADA HANTU KEEP THE DOOR LOCKED",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "0P0XJtTgjJM",
+"t": "AKU DIKEJAR HANTU POCONG KKN THE HAUNTED VILLAGE PART 2",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "IQPGR2iOcD8",
+"t": "SERAM MASUK KAMPUNG HANTU KKN THE HAUNTED VILLAGE PART 1",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
 "id": "s17ZlJGPFM4",
 "t": "24 JAM AMBIL TELUR SQUISHY STEAL AN EGG FOR SQUISY DUMPLING",
 "c": "geng",
@@ -825,8 +913,52 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "SHUMAxLnzPI",
+"t": "WOI HANTU DATANG KUNCI PINTU KEEP THE DOOR LOCKED",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "JCsquGqALGc",
+"t": "AKU VIDEO CALL KPOP DEMON HUNTER LAGI SERAM SEMUA JADI HANTU",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "rNTR7EB_il8",
+"t": "SERAM HANTU SPONGEBOB WEH MIDNIGHT SPONGEBOB HORROR",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
 "id": "jwGGXFKig_o",
 "t": "24 JAM MEMANCING IKAN GERGASI FAT FISH ROBLOX",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
+"id": "02TdNmGOPHE",
+"t": "AKU MAIN MRBEAST ISLAND ESCAPE SERAM MACAM 99 NIGHT IN FOREST",
 "c": "geng",
 "l": "ms",
 "a": [
@@ -849,72 +981,6 @@ const BARU=[
 {
 "id": "v22Q8qVG_gY",
 "t": "NEEDOH VS SQUISHY DUMPLING VIRAL TOWER OBBY",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "7SeF57kfUks",
-"t": "24 JAM JUAL SQUISHY AKU ADA KEDAI SENDIRI!",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "YqFxL0_GNi0",
-"t": "AKU MAIN TRADING SQUISHY DUMPLING",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "CLKGB9znxWk",
-"t": "AKU BELI SQUISHY DALAM ROBLOX",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "kDSxOn4COr8",
-"t": "24 JAM JADI SPIDERMAN PRISON OBBY ROBLOX",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "0XA5kFEt9H0",
-"t": "TOY STORY 5 PRISON RUN OBBY",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "kuaVPBoBPWE",
-"t": "24 JAM MAIN ASMR TOWER",
 "c": "geng",
 "l": "ms",
 "a": [
