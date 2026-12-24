@@ -138,5 +138,21 @@ V('Gcw6oKKpyks','Mechamato: Kemunculan Koncho-Koncho','kartun','ms',7,12,MO),
 V('J1UjCZidrw4','Mechamato: Di Bawah Paras Beku','kartun','ms',7,12,MO),
 V('Qt8kfgolt8Q','Ejen Ali: Misi Iris','kartun','ms',7,12,EA),
 V('kRfuLhdHrXM','Ejen Ali: Misi Alpha','kartun','ms',7,12,EA),
-V('p769WH_pXdw','Ejen Ali: Misi Seri','kartun','ms',7,12,EA)
+V('p769WH_pXdw','Ejen Ali: Misi Seri','kartun','ms',7,12,EA),
+// Mukbang
+V('iHa9fslTSDE','Makanan Sekolah Malaysia: Keluarga Korea','mukbang','en',5,12,'makanfamily KOREA'),
+V('9VrJpXuH1u0','Pasar Malam Sepang: Keluarga Korea','mukbang','en',5,12,'makanfamily KOREA'),
+V('tDH-xnbxPgI','Sehari Makan Rendang: Keluarga Korea','mukbang','en',5,12,'makanfamily KOREA'),
+V('HbapjD23qZk','Makanan Tempatan Malaysia: Keluarga Korea','mukbang','en',5,12,'makanfamily KOREA'),
+V('00fo1j-6Tkc','Kartun Mukbang: Matcha, Coklat & Macaron','mukbang','en',4,12,'SHUYA'),
+V('MotHlNs2SZY','Kartun Mukbang: Tanghulu','mukbang','en',4,12,'SHUYA'),
+V('ixuLCYVXx7c','Kartun Mukbang: Sup Masakan Mak','mukbang','en',4,12,'SHUYA'),
+V('FzLZqxdcuJs','Sally Makan, Bahagian 1','mukbang','en',4,12,'LINE FRIENDS'),
+V('3PAto0Ay3mw','Sally Makan, Bahagian 2','mukbang','en',4,12,'LINE FRIENDS'),
+V('wNeoCII0l48','Sally Makan, Bahagian 3','mukbang','en',4,12,'LINE FRIENDS'),
+V('8bK3A3gLn5I','Sepinggan Buah Segar','mukbang','en',5,12,'Stella ASMR'),
+V('c0x5zMngy-4','Nasi Lemak & Ayam Goreng','mukbang','ms',6,12,'FoodieLicious ASMR'),
+V('XjZfnjhqO4A','Beriani Ayam','mukbang','ms',6,12,'FoodieLicious ASMR'),
+V('T9LmWk-qgoE','Jenis-Jenis Durian di Malaysia','mukbang','ms',7,12,'isaac osman'),
+V('ehmf6hhJOUA','10 Cara Makan Durian','mukbang','ms',7,12,'isaac osman')
 ];

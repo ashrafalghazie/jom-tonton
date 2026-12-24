@@ -2,12 +2,13 @@
 const $=s=>document.querySelector(s);
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const KEY='jomtonton';
-let S={age:'',lang:'',fav:[],hide:[],own:[],pin:'',limit:0,day:'',used:0};
+let S={age:'',lang:'',fav:[],hide:[],own:[],pin:'',auto:true,seen:[],limit:0,day:'',used:0};
 try{Object.assign(S,JSON.parse(localStorage.getItem(KEY)||'{}'))}catch(e){}
 const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(S))}catch(e){}};
 const svg=(b)=>`<svg viewBox="0 0 48 48" aria-hidden="true">${b}</svg>`;
 const heart='M24 41C9 30 5 23 5 16a10 10 0 0 1 19-4 10 10 0 0 1 19 4c0 7-4 14-19 25z';
 const CATS={
+ baru:{n:'Video baru',c:'#fff09a',i:`<path d="M24 3l6 13 14 2-10 10 2 15-12-7-12 7 2-15L4 18l14-2z" fill="#f08c00" stroke="#f08c00" stroke-width="3" stroke-linejoin="round"/><path d="M24 15v13M24 34v.500" stroke="#fff" stroke-width="4" stroke-linecap="round"/>`,q:'Apa perkara baik yang kamu nampak dalam video tadi?'},
  kasih:{n:'Kasih sayang',c:'#ffc9c4',i:`<path d="${heart}" fill="#ef4f5f"/><path d="M13 15q2-4 6-3" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round"/>`,q:'Siapa yang kamu sayang? Pergi peluk dia sekarang!'},
  syukur:{n:'Iman & syukur',c:'#d3cdf6',i:`<path d="M31 6a18 18 0 1 0 11 27A15 15 0 0 1 31 6z" fill="#6a56c9"/><path d="M36 13l2 5 5 .4-4 3.4 1.300 5-4.300-2.700-4.300 2.700 1.300-5-4-3.400 5-.4z" fill="#ffb52e"/>`,q:'Cuba sebut tiga perkara yang kamu syukuri hari ini.'},
  tanggung:{n:'Tanggung&shy;jawab',c:'#bfe6d2',i:`<rect x="9" y="8" width="30" height="35" rx="5" fill="#1f8a63"/><rect x="17" y="4" width="14" height="8" rx="3" fill="#17383a"/><path d="M15 21l3 3 5-6M15 33l3 3 5-6M28 22h6M28 34h6" stroke="#fff" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>`,q:'Apa satu tugas di rumah yang kamu boleh buat hari ini?'},
@@ -18,12 +19,19 @@ const CATS={
  alam:{n:'Alam & sains',c:'#cdebac',i:`<path d="M24 44V22" stroke="#3d6b12" stroke-width="4" stroke-linecap="round"/><path d="M24 26C10 27 6 18 6 9c11 0 18 5 18 17z" fill="#5d9c1c"/><path d="M24 32c0-11 7-16 18-16 0 10-6 17-18 16z" fill="#83c02f"/>`,q:'Apa yang kamu belajar? Cuba ajar orang lain pula.'},
  lagu:{n:'Lagu best',c:'#ffd0ea',i:`<path d="M18 36V11l22-5v25" stroke="#a3278a" stroke-width="5" fill="none" stroke-linejoin="round"/><ellipse cx="12" cy="37" rx="7" ry="6" fill="#a3278a"/><ellipse cx="34" cy="32" rx="7" ry="6" fill="#a3278a"/>`,q:'Lagu apa yang kamu paling suka? Jom nyanyi sama-sama!'},
  cikgu:{n:'Lagu cikgu',c:'#cfe8c9',i:`<rect x="4" y="7" width="40" height="28" rx="4" fill="#24613a" stroke="#b5793a" stroke-width="4"/><path d="M13 26V16l10-2v10" stroke="#fff" stroke-width="3" fill="none"/><circle cx="11" cy="27" r="3" fill="#fff"/><circle cx="21" cy="25" r="3" fill="#fff"/><path d="M29 16h8M29 23h6" stroke="#fff" stroke-width="3" stroke-linecap="round"/><path d="M14 43l3-7M34 43l-3-7" stroke="#b5793a" stroke-width="4" stroke-linecap="round"/>`,q:'Siapa cikgu yang kamu suka? Nanti ucap terima kasih pada cikgu.'},
- kartun:{n:'Kartun Malaysia',c:'#ffcfa8',i:`<path d="M15 4l9 9 9-9" stroke="#17383a" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="4" y="13" width="40" height="29" rx="7" fill="#e2542b"/><rect x="10" y="19" width="28" height="17" rx="4" fill="#fff"/><path d="M21 22l9 5.500-9 5.500z" fill="#17383a"/>`,q:'Apa perangai baik watak dalam cerita tadi?'}
+ kartun:{n:'Kartun Malaysia',c:'#ffcfa8',i:`<path d="M15 4l9 9 9-9" stroke="#17383a" stroke-width="4" fill="none" stroke-linecap="round"/><rect x="4" y="13" width="40" height="29" rx="7" fill="#e2542b"/><rect x="10" y="19" width="28" height="17" rx="4" fill="#fff"/><path d="M21 22l9 5.500-9 5.500z" fill="#17383a"/>`,q:'Apa perangai baik watak dalam cerita tadi?'},
+ mukbang:{n:'Mukbang',c:'#c9ecf0',i:`<path d="M5 23h38c0 11-7 19-19 19S5 34 5 23z" fill="#127c8a"/><path d="M12 19c0-7 6-9 12-9s12 2 12 9z" fill="#fff"/><path d="M31 15L43 4M35 18L46 9" stroke="#8a4b20" stroke-width="3.500" stroke-linecap="round"/>`,q:'Makan secukupnya ya. Apa makanan sihat yang kamu suka?'}
 };
 const AGES=[['','Semua umur'],['4','4–6'],['7','7–9'],['10','10–12']],LANGS=[['','Semua'],['ms','Melayu'],['en','English']];
 let cat='',favOnly=false,cur=null,player=null,tick=0,gen=0;
-const all=()=>[...S.own,...VIDEOS].filter(v=>CATS[v.c]&&!S.hide.includes(v.id));
-const shown=()=>all().filter(v=>(!cat||v.c===cat)&&(!S.lang||v.l===S.lang)&&(!S.age||(v.a[0]<=+S.age+2&&v.a[1]>=+S.age))&&(!favOnly||S.fav.includes(v.id)));
+const baruList=()=>S.auto&&typeof BARU!=='undefined'?BARU:[];
+// Susunan dikocok sekali setiap kali app dibuka, jadi tak sama setiap kali.
+const RANK={},rank=v=>RANK[v.id]??(RANK[v.id]=Math.random());
+let picks=null;
+function pilih(){const l=all().filter(v=>v.c!=='baru'&&fits(v));const f=l.filter(v=>!S.seen.includes(v.id)),o=l.filter(v=>S.seen.includes(v.id));return [...f.sort((a,b)=>rank(a)-rank(b)),...o.sort((a,b)=>rank(a)-rank(b))].slice(0,8).map(v=>v.id)}
+const fits=v=>(!S.lang||v.l===S.lang)&&(!S.age||(v.a[0]<=+S.age+2&&v.a[1]>=+S.age));
+const all=()=>[...S.own,...VIDEOS,...baruList()].filter(v=>CATS[v.c]&&!S.hide.includes(v.id));
+const shown=()=>all().filter(v=>(!cat||v.c===cat)&&fits(v)&&(!favOnly||S.fav.includes(v.id))).sort((a,b)=>rank(a)-rank(b));
 const thumb=v=>`<div class="th" style="--c:${CATS[v.c].c}">${svg(CATS[v.c].i)}<img loading="lazy" alt="" src="https://i.ytimg.com/vi/${v.id}/mqdefault.jpg" onerror="this.remove()"></div>`;
 const card=v=>`<div class="v"><button class="go" data-v="${v.id}">${thumb(v)}<b>${esc(v.t)}</b><small>${esc(v.by)}</small></button><button class="fav" data-f="${v.id}" aria-label="Kegemaran" aria-pressed="${S.fav.includes(v.id)}"><svg viewBox="0 0 48 48"><path d="${heart}"/></svg></button></div>`;
 const seg=(l,k)=>l.map(([v,n])=>`<button data-k="${k}" data-x="${v}" aria-pressed="${S[k]===v}">${n}</button>`).join('');
@@ -33,7 +41,10 @@ function draw(){
   $('#favb').setAttribute('aria-pressed',favOnly);
   const l=shown();let h='';
   if(!l.length)h=`<div class="empty">${favOnly?'Belum ada kegemaran di sini. Tekan hati pada video yang kamu suka.':'Tiada video untuk pilihan ini. Cuba umur, bahasa atau topik lain.'}</div>`;
-  else for(const k in CATS){const g=l.filter(v=>v.c===k);if(g.length)h+=`<h2>${CATS[k].n}</h2><div class="grid">${g.map(card).join('')}</div>`}
+  else{
+    if(!cat&&!favOnly){picks=picks||pilih();const p=picks.map(i=>l.find(v=>v.id===i)).filter(Boolean);if(p.length)h+=`<h2>Pilihan kali ini</h2><div class="grid">${p.map(card).join('')}</div>`}
+    for(const k in CATS){const g=l.filter(v=>v.c===k);if(g.length)h+=`<h2>${CATS[k].n}</h2><div class="grid">${g.map(card).join('')}</div>`}
+  }
   $('#out').innerHTML=h;
 }
 /* ---- pemain ---- */
@@ -67,7 +78,7 @@ async function watch(id,from=0){
     // Kalau pemain bertukar ke video yang tiada dalam pilihan, pasang semula video asal.
     const now=player.getVideoData&&player.getVideoData();if(now&&now.video_id&&now.video_id!==v.id)return watch(v.id);
     if(!seeking){const d=player.getDuration()||0,t=player.getCurrentTime()||0;sk.value=d?t/d*1000:0;$('#tm').textContent=mmss(t)+' / '+mmss(d)}
-    if(player.getPlayerState()===1){roll();S.used++;save();if(over()){closeWatch();lock()}}},1000);
+    if(player.getPlayerState()===1){if(!S.seen.includes(v.id))S.seen=[...S.seen,v.id].slice(-400);roll();S.used++;save();if(over()){closeWatch();lock()}}},1000);
 }
 function panel(h){stop();$('#watch').classList.remove('full');$('#stage').innerHTML=`<div class="msg">${h}</div>`;$('#ctl').hidden=true}
 function ended(v){const n=nextList(v)[0];panel(`<small>Dah habis!</small><p>${CATS[v.c].q}</p><div class="row">${n?`<button class="btn" data-v="${n.id}">Video seterusnya</button>`:''}<button class="btn q" data-v="${v.id}">Ulang</button><button class="btn q" data-w="close">Pilih lain</button></div>`)}
@@ -91,18 +102,21 @@ function gate(ok){
 }
 function vid(u){u=u.trim();if(/^[\w-]{11}$/.test(u))return u;try{const x=new URL(/^https?:/.test(u)?u:'https://'+u);const h=x.hostname.replace(/^(www|m|music)\./,'');let id='';if(h==='youtu.be')id=x.pathname.slice(1,12);else if(h==='youtube.com'||h==='youtube-nocookie.com')id=x.searchParams.get('v')||(x.pathname.match(/^\/(?:shorts|embed|live)\/([\w-]{11})/)||[])[1]||'';return /^[\w-]{11}$/.test(id)?id:''}catch(e){return ''}}
 function settings(msg=''){
-  roll();const e=[...S.own,...VIDEOS];
+  roll();const e=[...S.own,...VIDEOS,...baruList()];
   dlg.innerHTML=`<h2>Ruang Ibu Ayah</h2>
   <h3>Had masa menonton sehari</h3><p>Hari ini dah tonton ${Math.floor(S.used/60)} minit.</p>
   <select class="fld" id="lim" aria-label="Had masa">${[[0,'Tiada had'],[15,'15 minit'],[30,'30 minit'],[45,'45 minit'],[60,'1 jam'],[90,'1 jam 30 minit'],[120,'2 jam']].map(([m,n])=>`<option value="${m}" ${S.limit===m?'selected':''}>${n}</option>`).join('')}</select>
   <button class="btn q" id="rst">Kira semula masa hari ini</button>
+  <h3>Video baru automatik</h3><p>Video terbaru dari Omar & Hana, Didi & Friends, Upin & Ipin, SciShow Kids dan Sesame Street. Video ini belum disemak oleh sesiapa.</p>
+  <select class="fld" id="aut" aria-label="Video baru automatik"><option value="1">Hidup</option><option value="0" ${S.auto?'':'selected'}>Tutup</option></select>
   <h3>Tambah video sendiri</h3><p>Salin link video dari YouTube. Tonton dulu sampai habis sebelum tambah.</p>
-  <form id="add"><input class="fld" name="u" placeholder="Link YouTube" aria-label="Link YouTube" required><input class="fld" name="t" placeholder="Tajuk video" aria-label="Tajuk video" required maxlength="80"><select class="fld" name="c" aria-label="Topik">${Object.entries(CATS).map(([k,c])=>`<option value="${k}">${c.n}</option>`).join('')}</select><select class="fld" name="l" aria-label="Bahasa"><option value="ms">Melayu</option><option value="en">English</option></select><div class="err" role="alert">${esc(msg)}</div><button class="btn">Tambah</button></form>
+  <form id="add"><input class="fld" name="u" placeholder="Link YouTube" aria-label="Link YouTube" required><input class="fld" name="t" placeholder="Tajuk video" aria-label="Tajuk video" required maxlength="80"><select class="fld" name="c" aria-label="Topik">${Object.entries(CATS).filter(([k])=>k!=='baru').map(([k,c])=>`<option value="${k}">${c.n}</option>`).join('')}</select><select class="fld" name="l" aria-label="Bahasa"><option value="ms">Melayu</option><option value="en">English</option></select><div class="err" role="alert">${esc(msg)}</div><button class="btn">Tambah</button></form>
   <h3>Senarai video</h3><p>Video yang disorok tak akan muncul untuk anak.</p>
   <div class="list">${e.map(v=>`<div><span>${esc(v.t)}</span>${v.own?`<button data-del="${v.id}">Buang</button>`:`<button data-hide="${v.id}">${S.hide.includes(v.id)?'Tunjuk':'Sorok'}</button>`}</div>`).join('')}</div>
   <h3>PIN</h3><div class="row" style="justify-content:flex-start"><button class="btn q" id="np">Tukar PIN</button><button class="btn" id="done">Siap</button></div>`;
   if(!dlg.open)dlg.showModal();
   $('#lim').onchange=x=>{S.limit=+x.target.value;save()};
+  $('#aut').onchange=x=>{S.auto=x.target.value==='1';save();settings()};
   $('#rst').onclick=()=>{S.used=0;save();settings()};
   $('#np').onclick=()=>{S.pin='';gate(()=>settings())};
   $('#done').onclick=()=>dlg.close();
@@ -120,7 +134,7 @@ document.addEventListener('click',e=>{
   const b=e.target.closest('button');if(!b||dlg.contains(b))return;const d=b.dataset;
   if(d.v)watch(d.v,+d.t||0);
   else if(d.f){S.fav=S.fav.includes(d.f)?S.fav.filter(x=>x!==d.f):[...S.fav,d.f];save();draw()}
-  else if(d.k){S[d.k]=d.x;save();draw()}
+  else if(d.k){S[d.k]=d.x;picks=null;save();draw()}
   else if(d.c){cat=cat===d.c?'':d.c;draw()}
   else if(b.id==='favb'){favOnly=!favOnly;draw()}
   else if(b.id==='parent')gate(()=>settings());

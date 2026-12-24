@@ -1,0 +1,26 @@
+name: Video baru
+on:
+  schedule:
+    - cron: '17 20 * * *' # 4:17 pagi waktu Malaysia
+  workflow_dispatch:
+permissions:
+  contents: write
+  pages: write
+concurrency: video-baru
+jobs:
+  kemas:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 alat/video_baru.py
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git diff --quiet -- baru.js && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Video baru' -- baru.js
+          git push
+          # Push dengan token ini tak bina Pages sendiri, jadi minta terus.
+          gh api -X POST "repos/${{ github.repository }}/pages/builds"
