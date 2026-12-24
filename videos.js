@@ -1,7 +1,7 @@
 // Senarai video pilihan. Satu baris satu video:
 // id = kod video YouTube, t = tajuk, c = topik, l = bahasa (ms/en), a = [umur dari, hingga], by = channel
 const V=(id,t,c,l,a,b,by)=>({id,t,c,l,a:[a,b],by});
-const OH='Omar & Hana',DF='Didi & Friends',UI="Les' Copaque Production",SS='Sesame Street',PB='PBS KIDS',SK='SciShow Kids',PK='Peekaboo Kidz',FS='Free School',CC='Crash Course Kids',TE='TED-Ed',SL='Smile and Learn',CV='ClickView',CD='ClassDojo',OK='One4kids',SW='Sesame Workshop',KP='EduwebTV KPM',LB='Learn Bright';
+const OH='Omar & Hana',DF='Didi & Friends',UI="Les' Copaque Production",SS='Sesame Street',PB='PBS KIDS',SK='SciShow Kids',PK='Peekaboo Kidz',FS='Free School',CC='Crash Course Kids',TE='TED-Ed',SL='Smile and Learn',CV='ClickView',CD='ClassDojo',OK='One4kids',SW='Sesame Workshop',KP='EduwebTV KPM',LB='Learn Bright',EA='Ejen Ali',MO='Monsta';
 const VIDEOS=[
 // Kasih sayang
 V('ClXU7hiAGM4','Sayang Mama Papa','kasih','ms',4,7,OH),
@@ -97,5 +97,46 @@ V('ncORPosDrjI','The Water Cycle','alam','en',7,12,PK),
 V('w36yxLgwUOc','Solar System','alam','en',6,12,PK),
 V('D1Ymc311XS8','Photosynthesis','alam','en',8,12,PK),
 V('ljRlB6TuMOU','Defining Gravity','alam','en',8,12,CC),
-V('MuKs9o1s8h8','Fabulous Food Chains','alam','en',8,12,CC)
+V('MuKs9o1s8h8','Fabulous Food Chains','alam','en',8,12,CC),
+// Lagu best
+V('7Sb3j-xlAUY','Luar Biasa','lagu','ms',4,12,UI),
+V('bqPqp_XLLTU','Goyang Upin & Ipin','lagu','ms',4,10,UI),
+V('mOnFHqfDD1E','Pengembala dan Biri-Biri','lagu','ms',4,10,UI),
+V('uIxMPNjWzj4','Jeng, Jeng, Jeng!','lagu','ms',5,12,UI),
+V('pzAJ10aRuBM','Rasa Sayang','lagu','ms',4,8,DF),
+V('1p3JBOLe_0w','Eh Wau Bulan','lagu','ms',4,8,DF),
+V('-aLH52P1qhw','Bangau Oh Bangau','lagu','ms',4,8,DF),
+V('TeOUdarOI34','Vroom Vroom Laju','lagu','ms',4,8,DF),
+V('B-tk5qqqihI','Sayangi Diri','lagu','ms',4,8,DF),
+V('TmCV0I6t-Zg','Assalamu Alaikum','lagu','ms',4,9,OH),
+V('KEUoR92fgOk','Kita Jaga Kita','lagu','ms',6,12,EA),
+V('qSYoSXF7ab8','Penjuara (Hael Husaini)','lagu','ms',7,12,EA),
+V('gSydjXLJKnw','Dunia Baru (Bunkface)','lagu','ms',6,12,MO),
+V('fFEtHl8HH10','Arena Cahaya (Zee Avi)','lagu','ms',7,12,'Astro Shaw'),
+V('BT7xBy_91so','Saya Anak Malaysia','lagu','ms',5,12,'Kementerian Perpaduan Negara'),
+V('6XwzWWD0Sio','Aku Berjanji (Faizal Tahir)','lagu','ms',6,12,'Radio Televisyen Malaysia'),
+// Lagu cikgu
+V('K-KsWHbrrl8','Terima Kasih Cikgu: Upin & Ipin','cikgu','ms',4,12,"Les' Copaque Music"),
+V('hgh4WDgl9S8','Terima Kasih Cikgu: Nyanyi Bersama','cikgu','ms',4,12,UI),
+V('b2E1T1ChhSI','Terima Kasih Cikgu: Omar & Hana','cikgu','ms',4,9,OH),
+V('g9_l1xl_jJg','Terima Kasih Cikgu: Didi & Friends','cikgu','ms',4,8,DF),
+V('eTX6YeB8ta4','Kami Guru Malaysia','cikgu','ms',5,12,'Cikgu Khairul Studios'),
+// Kartun Malaysia
+V('fECWUFcD4fg','Pada Zaman Dahulu: Sang Kancil & Kerbau','kartun','ms',5,12,UI),
+V('94gEFAMLutw','Pada Zaman Dahulu: Arnab & Katak','kartun','ms',5,12,UI),
+V('U-7KZ8s4YN0','Upin & Ipin: Kelab Susu Ceria','kartun','ms',4,12,UI),
+V('9jmd-RK_aoQ','Upin & Ipin: Hasil Tempatan','kartun','ms',4,12,UI),
+V('UJX3PRaG3Yo','Upin & Ipin: Angin','kartun','ms',4,12,UI),
+V('4jrdZZ0xZ-A','Upin & Ipin: Angkasa','kartun','ms',4,12,UI),
+V('dn3KZNYnTII','Didi & Friends: Wau Bulan Lagenda','kartun','ms',4,8,DF),
+V('hNJy2YpOrBc','Didi & Friends: Sayang Mama','kartun','ms',4,8,DF),
+V('h-_XDtdTGFM','Omar & Hana: Kisah Omar & Mimi','kartun','ms',4,9,OH),
+V('qNEpovHi9VQ','Omar & Hana: Kek Terakhir','kartun','ms',4,9,OH),
+V('mA-wDj_5Y_Q','BoBoiBoy Galaxy: Episod 1, Bahagian 1','kartun','ms',7,12,MO),
+V('1eMG5uWv4ZI','BoBoiBoy Galaxy: Episod 1, Bahagian 2','kartun','ms',7,12,MO),
+V('Gcw6oKKpyks','Mechamato: Kemunculan Koncho-Koncho','kartun','ms',7,12,MO),
+V('J1UjCZidrw4','Mechamato: Di Bawah Paras Beku','kartun','ms',7,12,MO),
+V('Qt8kfgolt8Q','Ejen Ali: Misi Iris','kartun','ms',7,12,EA),
+V('kRfuLhdHrXM','Ejen Ali: Misi Alpha','kartun','ms',7,12,EA),
+V('p769WH_pXdw','Ejen Ali: Misi Seri','kartun','ms',7,12,EA)
 ];
