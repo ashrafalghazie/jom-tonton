@@ -110,6 +110,17 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
+"id": "E6gH38RvIIU",
+"t": "Tanah Runtuh",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+8
+],
+"by": "Didi & Friends"
+},
+{
 "id": "q2I7LjktthQ",
 "t": "Samar - Samar",
 "c": "baru",
@@ -200,17 +211,6 @@ const BARU=[
 {
 "id": "9q7WmVZX8CE",
 "t": "Gol Penentu",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-8
-],
-"by": "Didi & Friends"
-},
-{
-"id": "gzYVBSr-F6k",
-"t": "Kancil Dan Buaya",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -770,6 +770,17 @@ const BARU=[
 "by": "Aqil Zulkiflee"
 },
 {
+"id": "rvoUi-vyYw4",
+"t": "Mobile Legend X Aqil Zulkiflee Collab",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee Gaming"
+},
+{
 "id": "Cf1iJUrV-o8",
 "t": "SERAM AIRPORT SECURITY ANOMALY",
 "c": "geng",
@@ -979,28 +990,6 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
-"id": "v22Q8qVG_gY",
-"t": "NEEDOH VS SQUISHY DUMPLING VIRAL TOWER OBBY",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee Gaming"
-},
-{
-"id": "3bTofWDhN1A",
-"t": "DINDA BELI SEMUA BLIND BAG MIXUE",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
 "id": "bPhCnsjOkxM",
 "t": "DINDA & KASIH NAIK BECA DI MELAKA",
 "c": "geng",
@@ -1201,6 +1190,17 @@ const BARU=[
 {
 "id": "UYAjigEgfGk",
 "t": "KASIH MAKAN SEPAH IBU PRANK LIPAS DATANG",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
+"id": "i8bJGw9UURQ",
+"t": "IBU BAWA PERGI BELI BUKU! TAK BOLEH BELI TOYS !!!",
 "c": "geng",
 "l": "ms",
 "a": [
