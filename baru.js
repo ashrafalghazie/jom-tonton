@@ -451,17 +451,6 @@ const BARU=[
 "by": "Sesame Street"
 },
 {
-"id": "hpIshOFL8DU",
-"t": "Sesame Street Full Episodes!Learn ABCs, 123s, Nursery Rhymes, & MORE",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
 "id": "fVhIESqeI3s",
 "t": "Show Kindness with Elmo and Friends!",
 "c": "baru",
@@ -541,6 +530,17 @@ const BARU=[
 {
 "id": "uUudukv3bEI",
 "t": "The Thankful Song with Elmo and Chris Pratt",
+"c": "baru",
+"l": "en",
+"a": [
+4,
+7
+],
+"by": "Sesame Street"
+},
+{
+"id": "HqAG_kACajc",
+"t": "Elmo and Tango's Puppy Playdate",
 "c": "baru",
 "l": "en",
 "a": [
