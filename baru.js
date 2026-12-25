@@ -110,6 +110,17 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
+"id": "NrDLBtcAGlc",
+"t": "Sepakan Halilintar",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+8
+],
+"by": "Didi & Friends"
+},
+{
 "id": "E6gH38RvIIU",
 "t": "Tanah Runtuh",
 "c": "baru",
@@ -200,17 +211,6 @@ const BARU=[
 {
 "id": "AYkj2bURhzI",
 "t": "Anak Itik Yang Istimewa",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-8
-],
-"by": "Didi & Friends"
-},
-{
-"id": "9q7WmVZX8CE",
-"t": "Gol Penentu",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -990,6 +990,17 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "B4fIcG3Ycgg",
+"t": "DINDA MUNA KIKIE KENE TINGGAL TEPI JALAN!!!",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
 "id": "bPhCnsjOkxM",
 "t": "DINDA & KASIH NAIK BECA DI MELAKA",
 "c": "geng",
@@ -1190,17 +1201,6 @@ const BARU=[
 {
 "id": "UYAjigEgfGk",
 "t": "KASIH MAKAN SEPAH IBU PRANK LIPAS DATANG",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "i8bJGw9UURQ",
-"t": "IBU BAWA PERGI BELI BUKU! TAK BOLEH BELI TOYS !!!",
 "c": "geng",
 "l": "ms",
 "a": [
