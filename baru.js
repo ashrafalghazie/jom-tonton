@@ -1,5 +1,16 @@
 const BARU=[
 {
+"id": "s3S5-JwKfZ0",
+"t": "Makanan Viral",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+9
+],
+"by": "Omar & Hana"
+},
+{
 "id": "skCmzbUxF0w",
 "t": "Mimi Hilang Misi Mencari Bermula!!",
 "c": "baru",
@@ -99,15 +110,15 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
-"id": "_TL7gsbSieM",
-"t": "Jom Beribadah!",
+"id": "hn_Bh7gWrr4",
+"t": "Rakit Buluh",
 "c": "baru",
 "l": "ms",
 "a": [
 4,
-9
+8
 ],
-"by": "Omar & Hana"
+"by": "Didi & Friends"
 },
 {
 "id": "NrDLBtcAGlc",
@@ -200,17 +211,6 @@ const BARU=[
 {
 "id": "j0OJ74p00L4",
 "t": "Larian Harapan",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-8
-],
-"by": "Didi & Friends"
-},
-{
-"id": "AYkj2bURhzI",
-"t": "Anak Itik Yang Istimewa",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -990,6 +990,17 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "Li1RsCW5vJ0",
+"t": "SKETSA DUIT MUNA KIKIE HILANG DICURI DINDA JADI POLIS",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
 "id": "B4fIcG3Ycgg",
 "t": "DINDA MUNA KIKIE KENE TINGGAL TEPI JALAN!!!",
 "c": "geng",
@@ -1190,17 +1201,6 @@ const BARU=[
 {
 "id": "f206yxzSLh8",
 "t": "DINDA KASIH PETIK 100 BIJI STRAWBERRY SEMPENA 100K SUBSCRIBERS",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "UYAjigEgfGk",
-"t": "KASIH MAKAN SEPAH IBU PRANK LIPAS DATANG",
 "c": "geng",
 "l": "ms",
 "a": [
