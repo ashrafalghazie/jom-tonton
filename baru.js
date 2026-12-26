@@ -440,6 +440,17 @@ const BARU=[
 "by": "SciShow Kids"
 },
 {
+"id": "VkkRcI4LfCc",
+"t": "Celebrating with Friends and Family",
+"c": "baru",
+"l": "en",
+"a": [
+4,
+7
+],
+"by": "Sesame Street"
+},
+{
 "id": "XcoQERDzTcM",
 "t": "Elmo Runs the Race and MORE",
 "c": "baru",
@@ -530,17 +541,6 @@ const BARU=[
 {
 "id": "Ri-FuFz0Nes",
 "t": "Abby’s Magical Beasties",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "uUudukv3bEI",
-"t": "The Thankful Song with Elmo and Chris Pratt",
 "c": "baru",
 "l": "en",
 "a": [
