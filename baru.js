@@ -110,6 +110,17 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
+"id": "924h8IM8ATo",
+"t": "Sungai",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+8
+],
+"by": "Didi & Friends"
+},
+{
 "id": "hn_Bh7gWrr4",
 "t": "Rakit Buluh",
 "c": "baru",
@@ -200,17 +211,6 @@ const BARU=[
 {
 "id": "o7GMaK0cibI",
 "t": "Jack Dan Kacang Ajaib Bahagian 1",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-8
-],
-"by": "Didi & Friends"
-},
-{
-"id": "j0OJ74p00L4",
-"t": "Larian Harapan",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -990,6 +990,17 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "tCaVJDA5KOY",
+"t": "DINDA KASIH UNBOXING BLIND BOX & MAINAN YG BELI MASA BERCUTI",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
 "id": "Li1RsCW5vJ0",
 "t": "SKETSA DUIT MUNA KIKIE HILANG DICURI DINDA JADI POLIS",
 "c": "geng",
@@ -1190,17 +1201,6 @@ const BARU=[
 {
 "id": "js29T38QdjU",
 "t": "KASIH DAH 2 TAHUN IBU BAWA PERGI CAMERON HIGHLAND",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "f206yxzSLh8",
-"t": "DINDA KASIH PETIK 100 BIJI STRAWBERRY SEMPENA 100K SUBSCRIBERS",
 "c": "geng",
 "l": "ms",
 "a": [
