@@ -550,6 +550,17 @@ const BARU=[
 "by": "Sesame Street"
 },
 {
+"id": "4lltNWLGPnI",
+"t": "BELAJAR BERSAMA AQIL! Perkataan Asas, Lagu Kanak-Kanak & Nyanyian Ceri",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee"
+},
+{
 "id": "eIPt9XwQK_s",
 "t": "SURPRISE HADIAH UNTUK ABANG SHAH AKU BELIKAN DJI OSMO POCKET 4",
 "c": "geng",
@@ -750,17 +761,6 @@ const BARU=[
 {
 "id": "LICiX5SN0oE",
 "t": "Ayana Aqila 1 tahun di Mekah",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee"
-},
-{
-"id": "Fye5MsWg3FM",
-"t": "AKU BAGI SEMUA ORANG CEREAL AQILICIOUS PERCUMA MOMMYHANA",
 "c": "geng",
 "l": "ms",
 "a": [
@@ -990,6 +990,28 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "WHVJePgC8zE",
+"t": "KASIH FIRST TIME HADAP BANJIR!!!",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
+"id": "08tXdZHooBI",
+"t": "IBU PERGI MIXUE NK BELI AISKRIM JER SEKALI KENE BELI BLIND BAG & BLIND",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
 "id": "tCaVJDA5KOY",
 "t": "DINDA KASIH UNBOXING BLIND BOX & MAINAN YG BELI MASA BERCUTI",
 "c": "geng",
@@ -1179,28 +1201,6 @@ const BARU=[
 {
 "id": "GceW4Je1EMY",
 "t": "DINDA BUAT TREND TIKTOK BOOM CLAP DENGAN MUNA KIKIE",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "hgmsHxOKQFM",
-"t": "IBU BELI PARCEL PINDUODUO SEMUA MAINAN DINDA KASIH",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "js29T38QdjU",
-"t": "KASIH DAH 2 TAHUN IBU BAWA PERGI CAMERON HIGHLAND",
 "c": "geng",
 "l": "ms",
 "a": [
