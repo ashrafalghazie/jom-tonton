@@ -110,6 +110,17 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
+"id": "v1Gkj-kVjt8",
+"t": "Taman Buah",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+8
+],
+"by": "Didi & Friends"
+},
+{
 "id": "924h8IM8ATo",
 "t": "Sungai",
 "c": "baru",
@@ -200,17 +211,6 @@ const BARU=[
 {
 "id": "HeB3LORLqJk",
 "t": "Cabaran Olimpik",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-8
-],
-"by": "Didi & Friends"
-},
-{
-"id": "o7GMaK0cibI",
-"t": "Jack Dan Kacang Ajaib Bahagian 1",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -440,6 +440,17 @@ const BARU=[
 "by": "SciShow Kids"
 },
 {
+"id": "w5yrreq2VN8",
+"t": "Soups and Sandwiches with Cookie Monster's Foodie Truck",
+"c": "baru",
+"l": "en",
+"a": [
+4,
+7
+],
+"by": "Sesame Street"
+},
+{
 "id": "sXmBeAk-Jv4",
 "t": "Winter Activities with Elmo",
 "c": "baru",
@@ -464,17 +475,6 @@ const BARU=[
 {
 "id": "XcoQERDzTcM",
 "t": "Elmo Runs the Race and MORE",
-"c": "baru",
-"l": "en",
-"a": [
-4,
-7
-],
-"by": "Sesame Street"
-},
-{
-"id": "hpIshOFL8DU",
-"t": "Sesame Street Full Episodes!Learn ABCs, 123s, Nursery Rhymes, & MORE",
 "c": "baru",
 "l": "en",
 "a": [
@@ -1210,6 +1210,17 @@ const BARU=[
 "by": "mizzatie"
 },
 {
+"id": "Xo4g-2yOg88",
+"t": "ADIK TUKAR BARANG SEKOLAH DENGAN IMAN ADIK AISH",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Faiq Freestyle"
+},
+{
 "id": "QQ1etai6iMs",
 "t": "PRANK ROSAKKAN SQUISHY ADIK AISH! IMAN SAMPAI NANGIS",
 "c": "geng",
@@ -1410,17 +1421,6 @@ const BARU=[
 {
 "id": "NkoIP9F1eqg",
 "t": "BORONG BLIND BOX IKUT WARNA! COKLAT VS PURPLE",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Faiq Freestyle"
-},
-{
-"id": "kulE2GmaRO0",
-"t": "SEHARIAN ABANG DAN ADIK TINGGAL DALAM VAN SEKOLAH",
 "c": "geng",
 "l": "ms",
 "a": [
