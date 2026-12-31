@@ -990,6 +990,17 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "Ok1TyUIwGGI",
+"t": "DINDA BARU NK UNBOXING MAINAN BARU",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
 "id": "WHVJePgC8zE",
 "t": "KASIH FIRST TIME HADAP BANJIR!!!",
 "c": "geng",
@@ -1190,17 +1201,6 @@ const BARU=[
 {
 "id": "hNoi9HmFIi4",
 "t": "DINDA & MUNA MAIN SLIME YANG VIRAL",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "GceW4Je1EMY",
-"t": "DINDA BUAT TREND TIKTOK BOOM CLAP DENGAN MUNA KIKIE",
 "c": "geng",
 "l": "ms",
 "a": [
