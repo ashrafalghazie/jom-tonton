@@ -110,6 +110,17 @@ const BARU=[
 "by": "Omar & Hana"
 },
 {
+"id": "GQUed73pPYk",
+"t": "Bunga Gergasi",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+8
+],
+"by": "Didi & Friends"
+},
+{
 "id": "v1Gkj-kVjt8",
 "t": "Taman Buah",
 "c": "baru",
@@ -200,17 +211,6 @@ const BARU=[
 {
 "id": "f4zP4EAhiKg",
 "t": "Jack & Kacang Ajaib Bahagian 2",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-8
-],
-"by": "Didi & Friends"
-},
-{
-"id": "HeB3LORLqJk",
-"t": "Cabaran Olimpik",
 "c": "baru",
 "l": "ms",
 "a": [
@@ -550,6 +550,17 @@ const BARU=[
 "by": "Sesame Street"
 },
 {
+"id": "X3NzdGu_m34",
+"t": "AKU BELIKAN AYANA DJI OSMO POCKET 4P",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "Aqil Zulkiflee"
+},
+{
 "id": "4lltNWLGPnI",
 "t": "BELAJAR BERSAMA AQIL! Perkataan Asas, Lagu Kanak-Kanak & Nyanyian Ceri",
 "c": "geng",
@@ -750,17 +761,6 @@ const BARU=[
 {
 "id": "09XuP-nXnTw",
 "t": "Birthday Ayana Aqila 1 tahun di Dubai",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "Aqil Zulkiflee"
-},
-{
-"id": "LICiX5SN0oE",
-"t": "Ayana Aqila 1 tahun di Mekah",
 "c": "geng",
 "l": "ms",
 "a": [
@@ -990,6 +990,17 @@ const BARU=[
 "by": "Aqil Zulkiflee Gaming"
 },
 {
+"id": "5NfJFzxF1BU",
+"t": "AKHIR NYA IBU SAMBUT BIRTHDAY KASIH!",
+"c": "geng",
+"l": "ms",
+"a": [
+4,
+12
+],
+"by": "mizzatie"
+},
+{
 "id": "Ok1TyUIwGGI",
 "t": "DINDA BARU NK UNBOXING MAINAN BARU",
 "c": "geng",
@@ -1190,17 +1201,6 @@ const BARU=[
 {
 "id": "MynExKTxZec",
 "t": "IBU & DINDA NAIK KAPAL BERPUSING!!! KASIH TAKUT",
-"c": "geng",
-"l": "ms",
-"a": [
-4,
-12
-],
-"by": "mizzatie"
-},
-{
-"id": "hNoi9HmFIi4",
-"t": "DINDA & MUNA MAIN SLIME YANG VIRAL",
 "c": "geng",
 "l": "ms",
 "a": [
