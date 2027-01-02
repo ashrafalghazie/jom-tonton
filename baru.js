@@ -1,5 +1,16 @@
 const BARU=[
 {
+"id": "FY5XJ4FIVPQ",
+"t": "Bilal Bin Rabah",
+"c": "baru",
+"l": "ms",
+"a": [
+4,
+9
+],
+"by": "Omar & Hana"
+},
+{
 "id": "s3S5-JwKfZ0",
 "t": "Makanan Viral",
 "c": "baru",
@@ -90,17 +101,6 @@ const BARU=[
 {
 "id": "9ZsacM6ZHFg",
 "t": "Masa Dengan Keluarga",
-"c": "baru",
-"l": "ms",
-"a": [
-4,
-9
-],
-"by": "Omar & Hana"
-},
-{
-"id": "hK-gFqexVtY",
-"t": "Diari Omar & Hana",
 "c": "baru",
 "l": "ms",
 "a": [
